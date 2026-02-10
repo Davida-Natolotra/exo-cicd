@@ -1,0 +1,9 @@
+services:
+  nestjs-api-prod:
+    build:
+      context: .
+      dockerfile: dockerfile.prod
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env-docker-prod
